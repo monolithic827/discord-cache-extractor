@@ -1,0 +1,21 @@
+[project]
+name = "discord-cache-extractor"
+version = "0.1.0"
+description = "Identify extension-less browser cache files by content and rename them"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "brotli>=1.2.0",
+]
+
+[project.scripts]
+discord-cache-extractor = "discord_cache_extractor.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
